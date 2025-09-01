@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Classroom | Home</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f7fa;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.4rem;
+      letter-spacing: 1px;
+    }
+    .nav-link {
+      font-weight: 500;
+      margin-left: 18px;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background: #ffd700;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover {
+      color: #ffd700 !important;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(135deg, #003366cc, #0056b3cc), 
+                  url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') no-repeat center/cover;
+      padding: 100px 20px 80px;
+      color: #fff;
+      text-align: center;
+    }
+    .hero-section h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    .hero-section p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+    .hero-video {
+      width: 60%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 20px;
+      border: 5px solid rgba(255,255,255,0.8);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+      margin-bottom: 20px; /* space before button */
+    }
+
+    /* Button */
+    .btn-custom {
+      background: linear-gradient(90deg, #ff8c00, #ffbb00);
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      padding: 12px 30px;
+      border-radius: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+    }
+
+    /* Highlights */
+    .highlights {
+      padding: 70px 20px;
+      background: #fff;
+    }
+    .highlights h2 {
+      font-weight: 700;
+      margin-bottom: 50px;
+      color: #003366;
+    }
+    .highlight-box {
+      background: #f9fbff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .highlight-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+    .highlight-box h4 {
+      color: #0056b3;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Virtual Classroom</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="subjects.html">Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="notes.html">Notes</a></li>
+          <li class="nav-item"><a class="nav-link" href="practice.html">Practice</a></li>
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Account</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="signup.html">Signup</a></li>
+              <li><a class="dropdown-item" href="logout.html">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <h1>Welcome to Virtual Classroom</h1>
+    <p>Learn • Practice • Grow</p>
+    <video controls autoplay muted loop class="hero-video">
+      <source src="notesbootstrap/new.mp4" type="video/mp4">
+    </video>
+    <!-- Button directly below video -->
+    <div>
+      <a href="subjects.html" class="btn btn-custom">🚀 Get Started</a>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="highlights text-center">
+    <div class="container">
+      <h2>Why Choose Virtual Classroom?</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="highlight-box">
+            <h4>📚 Easy Learning</h4>
+            <p>Access structured playlists & notes for every subject you need.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="highlight-box">
+            <h4>📝 Practice Section</h4>
+            <p>Solve practice questions & strengthen your concepts.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="highlight-box">
+            <h4>🌐 Anytime Anywhere</h4>
+            <p>Learn at your pace, on any device, wherever you are.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-3">
+    <p>© 2025 Virtual Classroom | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

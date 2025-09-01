@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Zone</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f5f7fa;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+
+    /* Navbar Hover Effect */
+    .navbar-nav .nav-link {
+      position: relative;
+      color: white !important;
+      padding-bottom: 5px;
+    }
+    .navbar-nav .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 3px;
+      background-color: orange;
+      transition: width 0.3s ease-in-out;
+    }
+    .navbar-nav .nav-link:hover::after,
+    .navbar-nav .nav-link.active::after {
+      width: 100%;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #003366cc, #0056b3cc), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') no-repeat center/cover;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      border-radius: 0 0 40px 40px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+
+    /* Cards */
+    .practice-card {
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .practice-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+    .card-body {
+      padding: 25px;
+      text-align: center;
+    }
+    .card-title {
+      font-weight: 600;
+      color: #003366;
+    }
+    .btn-custom {
+      background: linear-gradient(90deg, #ff8c00, #ffbb00);
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+      color: #fff;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      color: white;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Virtual Classroom</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="subjects.html">Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="notes.html">Notes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="practice.html">Practice</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Account</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="signup.html">Signup</a></li>
+              <li><a class="dropdown-item" href="logout.html">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Practice Zone</h1>
+    <p>Solve problems and strengthen your knowledge</p>
+  </header>
+
+  <!-- Practice Cards -->
+  <div class="container my-5">
+    <div class="row g-4">
+
+      <!-- HTML -->
+      <div class="col-md-4">
+        <div class="card practice-card">
+          <div class="card-body">
+            <h5 class="card-title">HTML Practice</h5>
+            <p>Practice headings, forms, tables & structure.</p>
+            <a href="practice-html.html" class="btn btn-custom">Start Practice</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS -->
+      <div class="col-md-4">
+        <div class="card practice-card">
+          <div class="card-body">
+            <h5 class="card-title">CSS Practice</h5>
+            <p>Selectors, box model, layouts, and styling.</p>
+            <a href="practice-css.html" class="btn btn-custom">Start Practice</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Java -->
+      <div class="col-md-4">
+        <div class="card practice-card">
+          <div class="card-body">
+            <h5 class="card-title">Java Practice</h5>
+            <p>Loops, arrays, classes, and OOP concepts.</p>
+            <a href="practice-java.html" class="btn btn-custom">Start Practice</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Python -->
+      <div class="col-md-4">
+        <div class="card practice-card">
+          <div class="card-body">
+            <h5 class="card-title">Python Practice</h5>
+            <p>Functions, loops, lists, and dictionaries.</p>
+            <a href="practice-python.html" class="btn btn-custom">Start Practice</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SQL -->
+      <div class="col-md-4">
+        <div class="card practice-card">
+          <div class="card-body">
+            <h5 class="card-title">SQL Practice</h5>
+            <p>Queries, joins, and database management.</p>
+            <a href="practice-sql.html" class="btn btn-custom">Start Practice</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- C++ -->
+      <div class="col-md-4">
+        <div class="card practice-card">
+          <div class="card-body">
+            <h5 class="card-title">C++ Practice</h5>
+            <p>Pointers, OOP, loops and data structures.</p>
+            <a href="practice-cpp.html" class="btn btn-custom">Start Practice</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center py-3">
+    <p class="mb-0">© 2025 Virtual Classroom | Practice makes perfect!</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

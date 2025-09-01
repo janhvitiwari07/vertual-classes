@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Notes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f5f7fa;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+
+    /* Navbar hover underline */
+    .navbar-nav .nav-link {
+      position: relative;
+      padding-bottom: 5px;
+      transition: color 0.3s ease;
+    }
+    .navbar-nav .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 3px;
+      background-color: orange;
+      transition: width 0.3s ease;
+      border-radius: 2px;
+    }
+    .navbar-nav .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #003366cc, #0056b3cc), 
+        url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') no-repeat center/cover;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      border-radius: 0 0 40px 40px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+
+    /* Notes Cards */
+    .notes-card {
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      background: white;
+    }
+    .notes-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+    .card-body {
+      padding: 25px;
+    }
+    .card-title {
+      font-weight: 600;
+      color: #003366;
+    }
+    .notes-list li {
+      margin-bottom: 8px;
+    }
+    .notes-list a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #0056b3;
+    }
+    .notes-list a:hover {
+      text-decoration: underline;
+    }
+
+    /* Download button */
+    .btn-download {
+      background: linear-gradient(90deg, #ff8c00, #ffbb00);
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      padding: 8px 18px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-download:hover {
+      transform: scale(1.05);
+      color: #fff;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      color: white;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Virtual Classroom</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="subjects.html">Subjects</a></li>
+          <li class="nav-item"><a class="nav-link active" href="notes.html">Notes</a></li>
+          <li class="nav-item"><a class="nav-link" href="practice.html">Practice</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Account</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="signup.html">Signup</a></li>
+              <li><a class="dropdown-item" href="logout.html">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>📘 Study Notes</h1>
+    <p>Download subject-wise notes and prepare easily</p>
+  </header>
+
+  <!-- Notes Cards -->
+  <div class="container my-5">
+    <div class="row g-4">
+
+      <!-- HTML Notes -->
+      <div class="col-md-4">
+        <div class="card notes-card">
+          <div class="card-body">
+            <h5 class="card-title">HTML Notes</h5>
+            <ul class="list-unstyled notes-list">
+              <li><a href="#">HTML Basics.pdf</a></li>
+              <li><a href="#">HTML Tags Explained.pdf</a></li>
+            </ul>
+            <a href="#" download class="btn btn-download">⬇ Download All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS Notes -->
+      <div class="col-md-4">
+        <div class="card notes-card">
+          <div class="card-body">
+            <h5 class="card-title">CSS Notes</h5>
+            <ul class="list-unstyled notes-list">
+              <li><a href="#">CSS Basics.pdf</a></li>
+              <li><a href="#">CSS Flexbox.pdf</a></li>
+            </ul>
+            <a href="#" download class="btn btn-download">⬇ Download All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SQL Notes -->
+      <div class="col-md-4">
+        <div class="card notes-card">
+          <div class="card-body">
+            <h5 class="card-title">SQL Notes</h5>
+            <ul class="list-unstyled notes-list">
+              <li><a href="#">SQL Queries.pdf</a></li>
+              <li><a href="#">Database Joins.pdf</a></li>
+            </ul>
+            <a href="#" download class="btn btn-download">⬇ Download All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Java Notes -->
+      <div class="col-md-4">
+        <div class="card notes-card">
+          <div class="card-body">
+            <h5 class="card-title">Java Notes</h5>
+            <ul class="list-unstyled notes-list">
+              <li><a href="#">Java OOP.pdf</a></li>
+              <li><a href="#">Java Collections.pdf</a></li>
+            </ul>
+            <a href="#" download class="btn btn-download">⬇ Download All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Python Notes -->
+      <div class="col-md-4">
+        <div class="card notes-card">
+          <div class="card-body">
+            <h5 class="card-title">Python Notes</h5>
+            <ul class="list-unstyled notes-list">
+              <li><a href="#">Python Basics.pdf</a></li>
+              <li><a href="#">Python Functions.pdf</a></li>
+            </ul>
+            <a href="#" download class="btn btn-download">⬇ Download All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- C++ Notes -->
+      <div class="col-md-4">
+        <div class="card notes-card">
+          <div class="card-body">
+            <h5 class="card-title">C++ Notes</h5>
+            <ul class="list-unstyled notes-list">
+              <li><a href="#">C++ Basics.pdf</a></li>
+              <li><a href="#">C++ OOP.pdf</a></li>
+            </ul>
+            <a href="#" download class="btn btn-download">⬇ Download All</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center py-3">
+    <p class="mb-0">© 2025 Virtual Classroom | Knowledge is Power!</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

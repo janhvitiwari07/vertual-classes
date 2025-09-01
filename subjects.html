@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Classroom | Subjects</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(rgba(0, 0, 50, 0.6), rgba(0, 0, 50, 0.6)),
+                  url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f") no-repeat center center/cover;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.4rem;
+      letter-spacing: 1px;
+    }
+    .nav-link {
+      font-weight: 500;
+      margin-left: 18px;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background: #ffd700;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover {
+      color: #ffd700 !important;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Subject Cards */
+    .subject-card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      color: #333;
+    }
+    .subject-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+    .subject-card h5 {
+      color: #003366;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+    .btn-subject {
+      background: linear-gradient(90deg, #ff8c00, #ffbb00);
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 25px;
+      border-radius: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .btn-subject:hover {
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #00264d, #0056b3);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Virtual Classroom</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="subjects.html">Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="notes.html">Notes</a></li>
+          <li class="nav-item"><a class="nav-link" href="practice.html">Practice</a></li>
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Account</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="signup.html">Signup</a></li>
+              <li><a class="dropdown-item" href="logout.html">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Subjects Section -->
+  <section class="container my-5">
+    <h2 class="text-center fw-bold mb-5 text-warning">📚 Explore Subjects</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="subject-card">
+          <h5>HTML</h5>
+          <p>Learn the structure of webpages with HTML basics.</p>
+          <a href="https://www.youtube.com/playlist?list=PLwGdqUZWnOp3aROg4wypcRhZqJG3ajZWJ" target="_blank" class="btn btn-subject">Watch Playlist</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="subject-card">
+          <h5>CSS</h5>
+          <p>Style your webpages and make them beautiful with CSS.</p>
+          <a href="https://www.youtube.com/playlist?list=PLwGdqUZWnOp3QWB95dv8TeAs5IznGsjWd" target="_blank" class="btn btn-subject">Watch Playlist</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="subject-card">
+          <h5>SQL</h5>
+          <p>Master database management and SQL queries.</p>
+          <a href="https://www.youtube.com/playlist?list=PLLOxZwkBK52DQZb5vYl16glD4l-TS7COl" target="_blank" class="btn btn-subject">Watch Playlist</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="subject-card">
+          <h5>Java</h5>
+          <p>Understand OOP concepts and backend programming with Java.</p>
+          <a href="https://www.youtube.com/@infobeansfoundation01" target="_blank" class="btn btn-subject">Watch Playlist</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="subject-card">
+          <h5>Python</h5>
+          <p>Build your programming foundation with Python.</p>
+          <a href="https://www.youtube.com/playlist?list=PL9ooVrP1hQOFJPqgUq9bks_8L-fE0ZtJM" target="_blank" class="btn btn-subject">Watch Playlist</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="subject-card">
+          <h5>C++</h5>
+          <p>Level up your coding with C++ and problem-solving skills.</p>
+          <a href="https://www.youtube.com/playlist?list=PLfqMhTWNBTe0gqj3t9nUE7KQZhH9WvSx-" target="_blank" class="btn btn-subject">Watch Playlist</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-3">
+    <p>© 2025 Virtual Classroom | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
